@@ -1,51 +1,120 @@
-![Luz · Mod-Manager](docs/brand/hero.png)
+<p align="center"><img src="docs/brand/hero.png" alt="Luz" width="100%"></p>
 
-<div align="center">
+<p align="center">**Luz** · [LuzMenu](https://github.com/acuteflower/luzmenu) · [LuzHook](https://github.com/acuteflower/luzhook) &nbsp;·&nbsp; <a href="https://acuteflower.github.io/luz/de.html">Webseite</a> &nbsp;·&nbsp; <a href="https://github.com/acuteflower/luz/releases">Herunterladen</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
 
-**Luz** · [LuzMenu](https://github.com/acuteflower/luzmenu) · [LuzHook](https://github.com/acuteflower/luzhook)
+# Licht für deinen Storymodus.
 
-[Interaktive Vorschau](https://acuteflower.github.io/luz/de.html) &nbsp; · &nbsp; [Releases](https://github.com/acuteflower/luz/releases) &nbsp; · &nbsp; [Mitmachen](CONTRIBUTING.md) &nbsp; · &nbsp; [English](README.md)
+Luz ist ein Mod-Manager, ein Trainer mit Fahr-HUD und der Hook, der beides ausführt, in einem Download. Alles öffnet sich im Spiel, in einem Look: F3 für deine Mods, F2 für deine Figur und deine Fahrt. *Luz* ist Spanisch für Licht.
 
-</div>
+> **1.0.0 · im Test** &nbsp; Der erste Release wird gerade im Spiel getestet. Rückmeldungen sind willkommen. Nur für den Offline-Storymodus. Nichts davon berührt das Online-Spiel.
 
-# Luz · Mod-Manager
+## Ein Blick hinein
 
-Mit F3 schaltest du Mods um, findest doppelt belegte Tasten und speicherst deine Auswahl als Profil. Alle Einstellungen erreichst du direkt im Spiel.
+<table><tr><td width="20%" valign="top"><a href="docs/brand/de-mods.jpg"><img src="docs/brand/de-mods.jpg" alt="Luz · deine Mods"></a><br><sub><b>Luz · deine Mods</b><br>Jeden Mod mit F3 ein- und ausschalten, Favoriten oben, Tastenkonflikte markiert.</sub></td><td width="20%" valign="top"><a href="docs/brand/de-menu.jpg"><img src="docs/brand/de-menu.jpg" alt="LuzMenu · Spieler"></a><br><sub><b>LuzMenu · Spieler</b><br>Gesundheit, Ausdauer, Laufen, Springen, Fahndung: Regler mit dem Spielwert neben deinem.</sub></td><td width="20%" valign="top"><a href="docs/brand/de-hud.jpg"><img src="docs/brand/de-hud.jpg" alt="LuzMenu · HUD"></a><br><sub><b>LuzMenu · HUD</b><br>Tacho, Koordinaten, Bildrate, Fahndungs-Timer und angeheftete Werte, jede Anzeige einzeln.</sub></td><td width="20%" valign="top"><a href="docs/brand/de-safe.jpg"><img src="docs/brand/de-safe.jpg" alt="Sicherer Start"></a><br><sub><b>Sicherer Start</b><br>Nach einem Absturz zeigt Luz die letzten Änderungen und nimmt sie mit einer Taste zurück.</sub></td><td width="20%" valign="top"><a href="docs/brand/de-look.jpg"><img src="docs/brand/de-look.jpg" alt="Ein Look"></a><br><sub><b>Ein Look</b><br>Fünf Himmel, die der Spieluhr folgen; Glas, Unschärfe, Neon und Bewegung für beide Menüs.</sub></td></tr></table>
 
-> **v1.0.0 · Im Test** &nbsp; Der erste Release ist in Vorbereitung. Der Test im Spiel steht noch aus. Nur für den Offline-Storymodus.
+<sub>Vorschauen: die echten Menüs, mit ihrem eigenen Renderer über Screenshots aus dem Spiel gezeichnet.</sub>
 
-## Vorschau
+<p align="center"><img src="docs/brand/live-hud.jpg" alt="HUD in game" width="100%"><br><sub>Echter Screenshot aus dem Spiel: Tacho und Bildrate des HUD während der Fahrt.</sub></p>
 
-<table>
-<tr><th>Favoriten anheften</th><th>Der Spielzeit folgen</th><th>Die letzten Änderungen prüfen</th></tr>
-<tr><td width="33%"><a href="docs/brand/de-mods.png"><img alt="Favoriten anheften" src="docs/brand/de-mods.png" width="100%"></a></td><td width="33%"><a href="docs/brand/de-look.png"><img alt="Der Spielzeit folgen" src="docs/brand/de-look.png" width="100%"></a></td><td width="33%"><a href="docs/brand/de-safe.png"><img alt="Die letzten Änderungen prüfen" src="docs/brand/de-safe.png" width="100%"></a></td></tr>
-</table>
+## Die Luz-Familie
 
-_Mit Beispieldaten und eigener Grafik gerendert. Ein Klick öffnet das Bild in voller Größe._
+| | | |
+|---|---|---|
+| **[Luz](https://github.com/acuteflower/luz)** · <kbd>F3</kbd><br>Mod-Manager | **[LuzMenu](https://github.com/acuteflower/luzmenu)** · <kbd>F2</kbd><br>Trainer und HUD | **[LuzHook](https://github.com/acuteflower/luzhook)** · <kbd>Insert</kbd><br>Laufzeit und SDK |
+| *Deine Mods auf einen Tastendruck.*<br>• Jedes LuzHook-Plugin und jeden Layer-Mod ein- und ausschalten<br>• Favoriten, Profile (F7 wechselt), Tastenkonflikte<br>• Die Einstellungen jedes Mods aus seinem Manifest<br>• Sicherer Start nach einem Absturz, mit Rückgängig | *Stell deine Figur und deine Fahrt ein.*<br>• Gesundheit, Ausdauer, Heilung, Unverwundbarkeit<br>• Laufgeschwindigkeit, Sprunghöhe, Gleiten, Schwimmen<br>• Fahndung, Geld, wer dich ignoriert<br>• Ein HUD: Tacho, Koordinaten, FPS, Fahndungs-Timer, Angeheftetes | *Der Hook, der alles ausführt.*<br>• Findet das Spiel unter jedem Layer und bindet seine 6.800 Natives<br>• Lädt Plugins und lädt sie neu (Einfg)<br>• Absturzberichte und Spielstand-Sicherungen<br>• Ein C++-SDK, eine Native-Konsole und Spieltests |
 
-- **Favoriten anheften** · Markiere einen Mod und drücke Links. Er bleibt oben in der Liste. Logos, Versionsnummern und Warnsymbole helfen dir bei der Orientierung.
-- **Der Spielzeit folgen** · Fünf Küstenmotive wechseln mit der Tageszeit. Wähle dein Lieblingsmotiv oder stelle Transparenz, Unschärfe, Neon und Bewegung für beide Menüs ein.
-- **Die letzten Änderungen prüfen** · Nach einem unerwarteten Spielende zeigt Luz die aufgezeichneten Änderungen an. Du kannst sie behalten oder rückgängig machen.
+## Installieren
 
-## Schnellstart
+1. **Du brauchst** · GTA VI für PC unter einem Layer (VIctory, darner, larp oder VODKA), im Storymodus. Sonst nichts, keinen anderen Script-Hook. ViceHook muss aus dem Mods-Ordner, das Installationsskript schiebt ihn beiseite.
+2. **Herunterladen** · Die neueste `Luz-v1.0.0-windows-x64.zip` unter [Releases](https://github.com/acuteflower/luz/releases). Darin: `mods\` (LuzHook.dll und der Ordner Luz mit Luz und LuzMenu), das SDK und `install.ps1`.
+3. **Installieren** · Spiel schließen. Zip entpacken, dann in diesem Ordner `powershell -ExecutionPolicy Bypass -File install.ps1 -Mods "<dein Layer>\mods"` ausführen (die Ordner stehen unten). Ohne `-Mods` sucht es die üblichen Ordner selbst. Was es ersetzt, landet in `mods\_before-luzhook-<Zeit>`.
+4. **Spielen** · Spiel starten. Eine Willkommenskarte zeigt, dass Luz da ist: F3 für Luz, F2 für LuzMenu. `mods\Luz\LuzHook.log` sagt, was LuzHook gefunden hat, falls etwas fehlt.
 
-LuzHook baut das gemeinsame Paket für Windows x64. Verwende alle drei Komponenten aus derselben Version. Hier findest du die Manager-Anleitung, ein Beispielmanifest und den Issue-Tracker.
+| Layer | Mods-Ordner |
+|---|---|
+| VIctory and forks (foxhound …) | `%LOCALAPPDATA%\victory\mods` |
+| darner | `%DARNER_HOME%\mods  or  %LOCALAPPDATA%\darner\mods` |
+| larp | `<larp.exe folder>\mods  or  %LOCALAPPDATA%\larp\mods` |
+| VODKA | `<vodka.exe folder>\mods  (or LARP_MODS_DIR)` |
 
-[Build-Anleitung](https://github.com/acuteflower/luzhook#building) · [Installation](https://github.com/acuteflower/luzhook#install) · [NightCruise.luz.json](examples/NightCruise.luz.json) · [Quellcode](https://github.com/acuteflower/luzhook/tree/main/luz/src/ui)
+```
+mods\
+  LuzHook.dll
+  Luz\
+    Luz.asi  LuzMenu.asi  *.luz.json  LuzHook.log
+    settings\  crash\  saves\
+```
 
-| Taste | Funktion |
-| --- | --- |
-| <kbd>F3</kbd> | Luz öffnen oder schließen |
-| <kbd>←</kbd> | Favoriten anheften oder lösen |
-| <kbd>→</kbd> | Mod-Einstellungen öffnen |
-| <kbd>F7</kbd> | Nächstes Profil anwenden |
+## Tasten
 
-## Pull Requests willkommen
+| | |
+|---|---|
+| <kbd>F3</kbd> | Luz: Mod-Manager öffnen und schließen |
+| <kbd>F2</kbd> | LuzMenu: Trainer öffnen und schließen |
+| <kbd>F7</kbd> | Luz: nächstes Profil, von überall |
+| <kbd>Einfg</kbd> | LuzHook: alle Plugins neu laden |
+| <kbd>7 / 9</kbd> | Im Menü: Reiter davor / danach (Nummernblock) |
+| <kbd>8 / 2</kbd> | Im Menü: hoch / runter |
+| <kbd>4 / 6</kbd> | Markierten Wert ändern (gehalten: schneller) |
+| <kbd>5</kbd> | Umschalten oder Livewert anheften |
+| <kbd>Entf</kbd> | Zurück zum Wert des Spiels |
+| <kbd>`</kbd> | Native-Konsole von LuzHook (nur im Dev-Modus) |
 
-Teste ein Mod-Manifest, verbessere eine Übersetzung oder hilf uns, lange Namen lesbarer zu machen. [Issue erstellen](https://github.com/acuteflower/luz/issues/new/choose) · [Leitfaden für Beiträge](CONTRIBUTING.md)
+## Sicher spielen
 
-[Kurzanleitung auf Deutsch](https://github.com/acuteflower/luzhook/blob/main/docs/quickstart-de.md)
+- **Sicherer Start** · Endete das Spiel mit einem Absturz, öffnet sich Luz von selbst und zeigt die Änderungen kurz davor. Eine Taste macht sie rückgängig.
+- **Absturzberichte** · Ein Absturz hinterlässt `mods\Luz\crash\<Zeit>\report.txt`: wo es abstürzte, welches Plugin lief, seine letzten Natives, dazu ein Minidump. Luz zeigt ihn beim nächsten Start.
+- **Spielstand-Sicherung** · Deine Spielstände (rund 1 MB) werden beim Start und vor Story-Sprüngen nach `mods\Luz\saves` kopiert, die letzten 20 bleiben. Einer kommt beim nächsten Start zurück, die ersetzten bleiben erhalten.
+- **Nur offline** · LuzHook macht nichts online und sendet nichts. Kein Konto, keine Telemetrie, kein Updater.
+
+## Für Modder
+
+- **In Luz auftauchen** · Leg eine `<Plugin>.luz.json` neben dein Plugin: Name, Autor, Version, Tasten und Einstellungen. Luz listet es, markiert Tastenkonflikte und bearbeitet seine Einstellungen. [Beispiel](examples/NightCruise.luz.json) · [Schema](https://github.com/acuteflower/luzhook/blob/main/luz/manifests/luz.schema.json)
+- **Ein Plugin schreiben** · Eine `.asi` in `mods\Luz` mit dem C++-SDK: aufgebaut wie Script Hook V, mit den Natives von GTA VI. [Plugin-Anleitung](https://github.com/acuteflower/luzhook/blob/main/docs/plugins.md) · [SDK-Header](https://github.com/acuteflower/luzhook/tree/main/sdk/inc)
+- **Natives erforschen** · Der Dev-Modus bringt eine Konsole (jedes Native aufrufen), einen Aufruf-Tracer, Vorher-nachher-Vergleiche und Spieltests per Skript. [Dev-Modus](https://github.com/acuteflower/luzhook/blob/main/docs/dev-mode.md)
+
+## Fragen
+
+<details><summary><b>Geht das online?</b></summary>
+
+Nein, und das wird es nie. LuzHook bleibt im Offline-Storymodus.
+
+</details>
+<details><summary><b>Brauche ich ViceHook oder Script Hook?</b></summary>
+
+Nein. LuzHook ersetzt ViceHook (es begann als dessen Fork). Beide laufen nicht zusammen; das Installationsskript schiebt ViceHook beiseite.
+
+</details>
+<details><summary><b>Welche Spielversion?</b></summary>
+
+Xbox Series 1.0.2.1 (Build 1794606036) unter einem PC-Layer. Andere Builds: LuzHook bindet Natives über ihre ID und schreibt ins Log, was es gefunden hat.
+
+</details>
+<details><summary><b>Wo sind meine Einstellungen?</b></summary>
+
+`mods\Luz\settings`: LuzHook.ini, Luz.ini, LuzMenu.ini, Profile. Ordner kopieren, um sie zu behalten.
+
+</details>
+<details><summary><b>Wie entferne ich es?</b></summary>
+
+`mods\LuzHook.dll` und den Ordner `mods\Luz` löschen. Das Spiel selbst wird nie verändert.
+
+</details>
+<details><summary><b>Controller?</b></summary>
+
+Ja: Xbox-Controller, und PlayStation-Controller, wo der Layer sie über SDL liest (VODKA, larp).
+
+</details>
+<details><summary><b>Etwas ist kaputt. Was schicke ich?</b></summary>
+
+[Issue eröffnen](https://github.com/acuteflower/luz/issues/new/choose) mit den Schritten und `report.txt` aus `mods\Luz\crash`, falls vorhanden. Keine Spielstände, keine Spieldateien.
+
+</details>
+
+## Mitmachen
+
+Beiträge sind willkommen: [Leitfaden](CONTRIBUTING.md) · [Fehler melden](https://github.com/acuteflower/luz/issues/new/choose). Code gehört nach [LuzHook](https://github.com/acuteflower/luzhook), dort entstehen alle drei Teile.
 
 ---
 
-[MIT](LICENSE) · [Third-party notices](https://github.com/acuteflower/luzhook/blob/main/NOTICE.md) · Unabhängiges Fanprojekt für den Offline-Storymodus. Keine Verbindung zu Rockstar Games oder Take-Two Interactive.
+<sub>[MIT](LICENSE) · [Hinweise zu Dritten](https://github.com/acuteflower/luzhook/blob/main/NOTICE.md) · Unabhängiges Fanprojekt für den Offline-Storymodus. Keine Verbindung zu Rockstar Games oder Take-Two Interactive. Die Screenshots zeigen das Spiel; Menüs, Logo und Code gehören zum Projekt.</sub>
